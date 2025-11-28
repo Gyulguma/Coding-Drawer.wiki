@@ -22,5 +22,7 @@
 - 직접 구현하지 않아도 이를 제공하는 자료구조가 있으므로 해당 자료구조의 구조를 잘 이해하고 적극 활용하는 것이 중요하다는 것을 배웠습니다.
 - 단, 여전히 직접 구현할 줄도 알아야 한다고 생각합니다.
 
+<br>
+
 > [문제 링크](https://www.acmicpc.net/problem/1202) <br>
 > [My Solution Code](https://github.com/Gyulguma/Coding-Drawer/blob/main/백준/Gold/1202. 보석 도둑/보석 도둑.java)
