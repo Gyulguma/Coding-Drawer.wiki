@@ -30,5 +30,7 @@
   - 크루스칼 알고리즘은 비용이 적은 간선부터 확인을 하기에 우선수위 큐 사용 대신 정렬 한번으로 구현할 수 있다.
   - 간선 체크 시 '사이클이 생기지 않아야' 하기에 이를 체크하기 위해 Union-Find를 사용하는 것이다. 만약, 선택된 간선의 개수가 `N-1`개라면 `MST`가 완성되었다는 것을 판단할 수 있다.
 
+<br>
+
 > [문제 링크](https://www.acmicpc.net/problem/1647) <br>
 > [My Solution Code](https://github.com/Gyulguma/Coding-Drawer/blob/main/백준/Gold/1647. 도시 분할 계획/도시 분할 계획.java)
