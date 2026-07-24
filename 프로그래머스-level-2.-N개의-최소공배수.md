@@ -22,7 +22,7 @@
   ```java
   //반복문
   public int getGCD(int a, int b) {
-    whlie(b != 0) {
+    while(b != 0) {
       int temp = a%b;
       a = b;
       b = temp;
